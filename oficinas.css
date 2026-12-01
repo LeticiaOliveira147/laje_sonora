@@ -76,6 +76,7 @@ h1, h2, h3 {
     border-bottom-color: var(--fita);
 }
 
+
 .foto {
     background-color: var(--concreto-escuro);
 }
@@ -159,6 +160,7 @@ h1, h2, h3 {
     align-items: center;
     gap: 40px;
 }
+
 .oficina h2{
     font-size: 48px;
     margin-bottom: 10px;
@@ -206,3 +208,4 @@ h1, h2, h3 {
         margin-top: 10px;
         font-weight: 700;
     }
+
